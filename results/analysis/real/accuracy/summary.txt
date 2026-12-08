@@ -1,0 +1,8 @@
+Across 16 models and 14 social traits, out-of-fold accuracy ranged from r = 0.23 to 0.81 (median 0.58); as a share of the noise ceiling, from 0.28 to 0.86.
+By model, mean social-trait accuracy ranged from 0.45 (R50-WebFace600K) to 0.73 (IRV1-CASIA).
+By trait, the best predicted was caring (mean r 0.64) and the worst confident (mean r 0.52).
+Accuracy varied less between traits (range of trait means 0.12) than between models within a trait (median range 0.32).
+On the hold-out faces, mean social-trait accuracy changed by -0.100 on average.
+Across the five fold splits, the median SD of an accuracy was 0.004; the largest was 0.158 (DeepFace, happy).
+Memorability (hit rate) was predicted with r = 0.11 to 0.50.
+Descriptively, mean social-trait accuracy correlated ρ = -0.12 with d′ and ρ = +0.67 with alignment.

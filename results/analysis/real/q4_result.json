@@ -1,0 +1,51 @@
+{
+ "assoc_traits": {
+  "attractive": 0.6882352941176471,
+  "emotStable": 0.5411764705882353,
+  "normal": 0.4588235294117647,
+  "responsible": 0.6470588235294118,
+  "trustworthy": 0.6735294117647058,
+  "confident": 0.45294117647058824,
+  "sociable": 0.5617647058823529,
+  "caring": 0.6235294117647059,
+  "humble": 0.7029411764705883,
+  "calm": 0.7529411764705882,
+  "happy": 0.5264705882352941,
+  "kind": 0.6147058823529412,
+  "intelligent": 0.4735294117647058,
+  "interesting": 0.6911764705882353
+ },
+ "p25_traits": 0.5301470588235294,
+ "memorability": {
+  "mem_logit_hr": {
+   "assoc": 0.8205882352941177,
+   "distinct": false
+  },
+  "mem_logit_far": {
+   "assoc": 0.4441176470588235,
+   "distinct": true
+  },
+  "mem_dprime": {
+   "assoc": 0.6411764705882352,
+   "distinct": false
+  }
+ },
+ "accuracy_mem_logit_hr": {
+  "Dlib": 0.4129,
+  "FaceNet512": 0.4293,
+  "FaceNet": 0.4488,
+  "VGG-Face": 0.4185,
+  "GhostFaceNet": 0.4094,
+  "OpenFace": 0.2937,
+  "ArcFace18": 0.3778,
+  "SFace": 0.3775,
+  "DeepFace": 0.2067,
+  "ArcFace34": 0.3827,
+  "ArcFace50": 0.3678,
+  "swinface": 0.318,
+  "ArcFace100": 0.3691,
+  "DeepID": 0.1058,
+  "w600k_r50": 0.2697,
+  "IRV1-casia": 0.5015
+ }
+}

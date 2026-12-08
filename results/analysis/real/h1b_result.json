@@ -1,0 +1,46 @@
+{
+ "aligned": {
+  "mean_dL": -0.0026586234933965542,
+  "ci95": [
+   -0.006816704465985269,
+   0.0038170518356321157
+  ],
+  "wilcoxon_p_greater": 0.928070068359375,
+  "n_positive": 5
+ },
+ "placebo": {
+  "mean_dL": -0.003024401042755364,
+  "ci95": [
+   -0.007526155786089116,
+   0.005672974690669014
+  ],
+  "wilcoxon_p_greater": 0.9893035888671875,
+  "n_positive": 4
+ },
+ "matched_random": {
+  "mean_dL": -0.013672048415968158,
+  "ci95": [
+   -0.01980107156704422,
+   -0.006570694628035521
+  ],
+  "wilcoxon_p_greater": 0.9996185302734375,
+  "n_positive": 2
+ },
+ "cv": {
+  "mean_dL": -0.004890816825566055,
+  "ci95": [
+   -0.008544330159350595,
+   -0.00017862823340988223
+  ],
+  "wilcoxon_p_greater": 0.9954071044921875,
+  "n_positive": 3
+ },
+ "manipulation_check": {
+  "mean_align_unseen_raw": 0.18968766787896713,
+  "mean_align_unseen_aligned": 0.2929956804664228,
+  "n_models_improved": 16
+ },
+ "transform_impl": "hojjati",
+ "epochs": 30,
+ "transform_validation_passed": true
+}

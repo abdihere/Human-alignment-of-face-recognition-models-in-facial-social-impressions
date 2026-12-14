@@ -50,11 +50,15 @@ No source data, images or model weights are redistributed here. The repository c
 | `notebooks/02_extension_models.ipynb` | extraction of the two extension models, pipeline check, copy check                                                   |
 | `notebooks/02b_h1_power.ipynb`        | power of the H1 test with the real model-level predictors                                                            |
 | `notebooks/03_analysis.ipynb`         | the full analysis; synthetic mode before registration, real mode after                                               |
+| `notebooks/04_results.ipynb`          | figures and tables of the registered results (no new tests)                                                          |
+| `notebooks/05_prediction_accuracy.ipynb` | prediction accuracy of the trait read-outs (unregistered, descriptive)                                               |
+| `notebooks/06_keles_and_checks.ipynb` | Keles et al.'s cross-prediction and checks B1–B4 (unregistered, exploratory)                                         |
 | `results/data/`                       | outputs of notebook 01                                                                                               |
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
 | `notes/osf/`                          | preregistration pages and their figures                                                                              |
+| `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
 | `environment/`                        | exact package versions                                                                                               |
 | `datasets/`, `models/`                | checksum lists only                                                                                                  |
 
@@ -72,6 +76,8 @@ No source data, images or model weights are redistributed here. The repository c
 4. Run the notebooks in order. Notebook 03 runs in synthetic mode by default; real mode is locked until the registration link is filled in.
 
 ## References
+
+The full reference list for the methods, models and datasets, with DOIs, is in [`REFERENCES.md`](REFERENCES.md) (BibTeX: [`references.bib`](references.bib)). The data sources:
 
 Bainbridge, W. A., Isola, P., & Oliva, A. (2013). The intrinsic memorability of face photographs. _Journal of Experimental Psychology: General, 142_(4), 1323–1334. https://doi.org/10.1037/a0033872
 

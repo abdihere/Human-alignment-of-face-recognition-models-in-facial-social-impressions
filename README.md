@@ -53,6 +53,7 @@ No source data, images or model weights are redistributed here. The repository c
 | `notebooks/04_results.ipynb`          | figures and tables of the registered results (no new tests)                                                          |
 | `notebooks/05_prediction_accuracy.ipynb` | prediction accuracy of the trait read-outs (unregistered, descriptive)                                               |
 | `notebooks/06_keles_and_checks.ipynb` | Keles et al.'s cross-prediction and checks B1–B4 (unregistered, exploratory)                                         |
+| `notebooks/07_methods_checks.ipynb`   | methods checks: penalty grid, effective degrees of freedom, equal dimensions, per-trait leakage, transformation without PCA (unregistered) |
 | `results/data/`                       | outputs of notebook 01                                                                                               |
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |

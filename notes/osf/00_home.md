@@ -33,6 +33,7 @@ Face-recognition models turn a face into a list of numbers. Some models judge fa
 7. Contingencies, existing data and deviations
 8. Reproducibility
 9. Glossary
+10. Analyses added after registration
 
 ## Links
 

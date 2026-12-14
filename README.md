@@ -32,6 +32,7 @@ The full rationale, design and decision rules are in the preregistration pages b
 7. [Contingencies, existing data and deviations](notes/osf/07_contingencies_and_deviations.md)
 8. [Reproducibility](notes/osf/08_reproducibility.md)
 9. [Glossary](notes/osf/09_glossary.md)
+10. [Analyses added after registration](notes/osf/10_added_analyses.md)
 
 ## Data and models
 

@@ -12,3 +12,4 @@ models/**
 results/**/cache/
 # scratch
 a.txt
+results/analysis/real/methods/cache/

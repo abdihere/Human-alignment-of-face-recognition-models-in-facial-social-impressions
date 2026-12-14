@@ -1,0 +1,10 @@
+Cross-prediction (Keles et al.'s measure): averaged over the 16 models, the mean |Spearman| between a read-out and a different trait's human ratings was 0.44 on the main faces (range across models 0.31–0.54) and 0.36 on the hold-out faces; mean accuracy on the diagonal was 0.55.
+After FDR correction, 100% of the 182 cross-predictions per model were significant on the main faces (98% on the hold-out faces).
+Off-target wins: per model, 5–12 of 14 read-outs (median 9) predicted another trait better than their own. In the matrix averaged over models, 2 of 14 human traits were best predicted by another trait's read-out.
+Residual cross-prediction: the trait that lowered cross-prediction most was most often caring (9 of 16 models). Partialling out that trait left on average 21% of the cross-prediction.
+Across the 182 pairs and 16 models, cross-prediction followed the human correlations between traits (ρ = +0.70).
+Across models, raw cross-prediction correlated ρ = +0.91 with mean accuracy, +0.51 with alignment and +0.15 with excess leakage L(m).
+Excess leakage by pair (B1): the largest mean signed excess was read-out confident → human humble (+0.051, positive in 13 of 16 models); 16 of 182 pairs had a positive mean.
+Demographics only (B2): gender, race and age predicted the traits with r = 0.16–0.57 (mean 0.39), against a mean model accuracy of 0.58; beyond demographics the models kept a mean partial r of 0.49.
+Reliability (B3): mean split-half reliability was 0.83 on the main faces and 0.82 on the hold-out faces; the ceiling ratio averaged 0.991 against an accuracy ratio of 0.827.
+Demographic decoding (B4): gender AUC 0.90–1.00, White-vs-not AUC 0.81–0.99, age r 0.40–0.89; gender AUC correlated ρ = +0.35 with alignment. Partialling out predicted gender left 77% of the cross-prediction, against 21% for the most impactful trait.

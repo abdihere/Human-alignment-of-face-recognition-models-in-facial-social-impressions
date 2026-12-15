@@ -1,6 +1,6 @@
-Penalty grid: in the registered grid a penalty at the edge of the grid was chosen for 3 models in more than 90% of fits; with the wider grid, 2 models had more than 5% of choices at an edge.
+Penalty grid: in the registered grid a penalty at the edge of the grid was chosen for 3 models in more than 90% of fits; with the wider grid, 2 models had more than 5% of choices at an edge (Dlib 32%, SwinFace 100%), 100% of these edge choices at the lower edge, where the read-out approaches unpenalised least squares.
 Wider grid: mean trait accuracy changed by +0.0343 on average (largest 0.1773); L(m) by -0.0021 (largest 0.0214).
-H1 with the wider grid: b = -0.0067, p = 0.0255, leave-one-family-out -0.0082 to -0.0010, hold-out -0.0087; all three conditions not all met.
+H1 with the wider grid: b = -0.0067, p = 0.0246, leave-one-family-out -0.0082 to -0.0010, hold-out -0.0087 (99,999 bootstrap draws); all three registered conditions are met.
 Embedding size: effective degrees of freedom ranged from 70 to 484; alignment and log(size) correlate ρ = -0.18 across models. With log(size) as a covariate, H1 gives b = -0.0096, p = 0.0023.
 All embeddings at 128 dimensions: H1 gives b = -0.0104, p = 0.0034; L(m) at 128 dimensions correlates ρ = +0.65 with the full-embedding values.
 Accuracy control: raw cross-prediction correlates ρ = +0.96 with mean accuracy; excess leakage ρ = -0.28.

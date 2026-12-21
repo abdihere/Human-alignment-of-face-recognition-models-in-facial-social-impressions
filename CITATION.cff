@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below, together with the preregistration (DOI 10.17605/OSF.IO/EVGJC)."
+title: "Human alignment of face recognition models in facial social impressions"
+type: software
+authors:
+  - family-names: Abdi
+    given-names: Muhammad
+  - family-names: Hojjati
+    given-names: Sobhan
+  - family-names: Bahmani Dehkordi
+    given-names: Zahra
+version: added-analyses
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/abdihere/Human-alignment-of-face-recognition-models-in-facial-social-impressions"
+url: "https://osf.io/n5hdm"
+keywords:
+  - face recognition
+  - face perception
+  - social impressions
+  - human alignment
+  - representational alignment
+  - deep neural networks
+  - preregistration
+abstract: >-
+  Preregistered secondary-data analysis of 16 face recognition models. It tests
+  whether models whose face-similarity judgments agree more with people's give
+  more specific predictions of social impressions, measured as excess leakage:
+  how much a model's prediction of one trait also tracks other traits, beyond the
+  entanglement already present in human ratings. It also tests whether an existing
+  alignment transformation (Hojjati et al., 2026) reduces excess leakage.
+references:
+  - type: generic
+    title: "Human alignment of face recognition models in facial social impressions (Secondary Data Preregistration)"
+    authors:
+      - family-names: Abdi
+        given-names: Muhammad
+      - family-names: Hojjati
+        given-names: Sobhan
+      - family-names: Bahmani Dehkordi
+        given-names: Zahra
+    year: 2026
+    doi: 10.17605/OSF.IO/EVGJC
+    publisher:
+      name: OSF Registries
+  - type: article
+    title: "Trade-off between performance and human-like perception in face recognition models"
+    authors:
+      - family-names: Hojjati
+        given-names: Sobhan
+      - family-names: Keshvari Ghadikolai
+        given-names: Dina
+      - family-names: Shakeripour
+        given-names: Alireza
+      - family-names: Bahmani
+        given-names: Zahra
+      - family-names: Shibata
+        given-names: Kazuhisa
+      - family-names: Lau
+        given-names: Hakwan
+      - family-names: Moharramipour
+        given-names: Ali
+    year: 2026
+    doi: 10.31234/osf.io/bz3f9_v4
+    notes: "PsyArXiv preprint"

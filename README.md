@@ -61,6 +61,7 @@ No source data, images or model weights are redistributed here. The repository c
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
 | `notes/osf/`                          | preregistration pages and their figures                                                                              |
 | `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
+| `LICENSE`, `CITATION.cff`             | licence of the code, and how to cite the repository                                                                  |
 | `environment/`                        | exact package versions                                                                                               |
 | `datasets/`, `models/`                | checksum lists only                                                                                                  |
 

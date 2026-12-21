@@ -86,3 +86,7 @@ Bainbridge, W. A., Isola, P., & Oliva, A. (2013). The intrinsic memorability of 
 Hojjati, S., Keshvari Ghadikolai, D., Shakeripour, A., Bahmani, Z., Shibata, K., Lau, H., & Moharramipour, A. (2026). _Trade-off between performance and human-like perception in face recognition models_ [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/bz3f9_v4
 
 Ma, D. S., Correll, J., & Wittenbrink, B. (2015). The Chicago face database: A free stimulus set of faces and norming data. _Behavior Research Methods, 47_(4), 1122–1135. https://doi.org/10.3758/s13428-014-0532-5
+
+## License
+
+The code (notebooks and scripts) is released under the MIT License ([`LICENSE`](LICENSE)). Text, figures and result files (`notes/`, `results/`, `REFERENCES.md`) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the licence of the OSF registration. The datasets, the model weights and Hojjati et al.'s data and code release are not part of this repository and remain under their own terms; `datasets/MANIFEST.sha256` and `models/MANIFEST.sha256` identify the files used.

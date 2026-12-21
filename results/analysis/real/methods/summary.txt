@@ -5,4 +5,5 @@ Embedding size: effective degrees of freedom ranged from 70 to 484; alignment an
 All embeddings at 128 dimensions: H1 gives b = -0.0104, p = 0.0034; L(m) at 128 dimensions correlates ρ = +0.65 with the full-embedding values.
 Accuracy control: raw cross-prediction correlates ρ = +0.96 with mean accuracy; excess leakage ρ = -0.28.
 Per trait: the read-out with the highest mean excess leakage is confident (-0.028); Lᵢ(m) correlates negatively with alignment for 11 of 14 traits.
+Per-trait accuracy: highest for caring (mean ρ = 0.64), lowest for confident (0.52); accuracy correlates positively with alignment for 14 of 14 traits.
 Transformation without PCA (14 models): alignment on unseen trials 0.190 → 0.314 (14/14 improved); mean ΔL -0.0006 [-0.0019, +0.0011], Wilcoxon p = 0.84, 5/14 models with less leakage.

@@ -70,10 +70,12 @@ No images, model weights or source data files are redistributed here. Per-face v
 | `notebooks/05_prediction_accuracy.ipynb` | prediction accuracy of the trait read-outs (unregistered, descriptive)                                               |
 | `notebooks/06_keles_and_checks.ipynb` | Keles et al.'s cross-prediction and checks B1–B4 (unregistered, exploratory)                                         |
 | `notebooks/07_methods_checks.ipynb`   | methods checks: penalty grid, effective degrees of freedom, equal dimensions, per-trait accuracy and leakage, transformation without PCA (unregistered) |
+| `notebooks/08_alignment_changes.ipynb` | follow-up study, preparation: a low-rank projection and a non-linear adapter that raise alignment, tested on similarity and recognition data only; no outcomes (unregistered) |
 | `results/data/`                       | outputs of notebook 01                                                                                               |
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
+| `results/followup/`                   | outputs of notebook 08                                                                                               |
 | `notes/osf/`                          | preregistration pages and their figures                                                                              |
 | `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
 | `LICENSE`, `CITATION.cff`             | licence of the code, and how to cite the repository                                                                  |

@@ -20,6 +20,21 @@ This project asks whether alignment, rather than accuracy, determines how _speci
 
 The full rationale, design and decision rules are in the preregistration pages below. They are the same pages as the OSF wiki.
 
+## Results
+
+The confirmatory analysis was run once, on 27 November 2026, the day after registration (tag `real-run`). The analyses added afterwards are described on page 10 and are reported separately.
+
+|                    | Result |
+| ------------------ | ------ |
+| **H1**             | Supported. Across the 16 models, one standard deviation of alignment corresponds to lower excess leakage, b = −0.0104 (wild cluster bootstrap-t, p = 0.003); every leave-one-family-out slope and the hold-out slope are negative. Excess leakage is below zero in all 16 models (−0.073 to −0.013), so a lower value lies further below the level that human ratings imply. Only differences between models are interpreted. |
+| **H1b**            | Not supported. Hojjati et al.'s transformation raises alignment on unseen trials in all 16 models (0.190 → 0.293) but does not lower excess leakage on the hold-out faces (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
+| **Q2**             | The richness of the predicted structure beyond noise is associated with alignment by ρ = +0.52, 95% CI [−0.08, 0.96]. |
+| **Q3**             | Excess demographic disparity rises with alignment, ρ = +0.72, 95% CI [0.12, 0.99], opposite to the expected direction. |
+| **Q4**             | Memorability is not distinct: its association with alignment (ρ = +0.82) lies above the 25th percentile of the 14 traits (0.53). |
+| **Methods checks** | Unregistered. The three conditions of H1 are also met with a wider penalty grid (b = −0.0067, p = 0.0246), although the slope is close to zero without the Dlib family (−0.0010); with log(embedding size) as a covariate (b = −0.0096, p = 0.002) and with every embedding reduced to 128 dimensions (b = −0.0104, p = 0.003). The transformation trained without PCA raises alignment (0.190 → 0.314) and leaves excess leakage unchanged (ΔL = −0.0006, p = 0.84). |
+
+Figures and tables: notebook 04 (registered results) and `results/analysis/real/`.
+
 ## Preregistration pages
 
 0. [Home](notes/osf/00_home.md)
@@ -41,7 +56,7 @@ The full rationale, design and decision rules are in the preregistration pages b
 - **External check and recognition test:** Chicago Face Database 3.0.1 (Ma, Correll & Wittenbrink, 2015).
 - **Models:** 16 face-recognition models in 12 families. Fourteen come from the Hojjati et al. release; two (ResNet-50 WebFace600K, Inception-ResNet-v1 CASIA-WebFace) were extracted for this project.
 
-No source data, images or model weights are redistributed here. The repository contains checksum lists ([`datasets/MANIFEST.sha256`](datasets/MANIFEST.sha256), [`models/MANIFEST.sha256`](models/MANIFEST.sha256)) so that anyone who obtains the files from their owners can verify they are identical.
+No images, model weights or source data files are redistributed here. Per-face values derived from the rating data (`results/data/trait_scores_20.csv`, `results/data/cfd_faces.csv`) are written by notebook 01 and are not tracked. The repository contains checksum lists ([`datasets/MANIFEST.sha256`](datasets/MANIFEST.sha256), [`models/MANIFEST.sha256`](models/MANIFEST.sha256)) so that anyone who obtains the files from their owners can verify they are identical.
 
 ## Repository layout
 
@@ -54,7 +69,7 @@ No source data, images or model weights are redistributed here. The repository c
 | `notebooks/04_results.ipynb`          | figures and tables of the registered results (no new tests)                                                          |
 | `notebooks/05_prediction_accuracy.ipynb` | prediction accuracy of the trait read-outs (unregistered, descriptive)                                               |
 | `notebooks/06_keles_and_checks.ipynb` | Keles et al.'s cross-prediction and checks B1–B4 (unregistered, exploratory)                                         |
-| `notebooks/07_methods_checks.ipynb`   | methods checks: penalty grid, effective degrees of freedom, equal dimensions, per-trait leakage, transformation without PCA (unregistered) |
+| `notebooks/07_methods_checks.ipynb`   | methods checks: penalty grid, effective degrees of freedom, equal dimensions, per-trait accuracy and leakage, transformation without PCA (unregistered) |
 | `results/data/`                       | outputs of notebook 01                                                                                               |
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
@@ -71,12 +86,13 @@ No source data, images or model weights are redistributed here. The repository c
     ```
     sha256sum -c datasets/MANIFEST.sha256
     ```
+    `FREEZE.sha256` lists the files frozen for the registration; check it at the tag `prereg-freeze`.
 2. For notebook 02 only, download the model weights and verify them against `models/MANIFEST.sha256`.
 3. Create a Python 3.11 environment:
     ```
     pip install -r environment/requirements-models.lock.txt
     ```
-4. Run the notebooks in order. Notebook 03 runs in synthetic mode by default; real mode is locked until the registration link is filled in.
+4. Run the notebooks in order. Notebook 03 is set to the real mode of the registered run; its synthetic mode reruns the simulation made before registration.
 
 ## References
 

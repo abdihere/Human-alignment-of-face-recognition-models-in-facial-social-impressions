@@ -8,6 +8,9 @@ datasets/**
 # weights: only the checksum list is tracked
 models/**
 !models/MANIFEST.sha256
+# per-face values derived from the rating data (written by notebook 01)
+results/data/trait_scores_20.csv
+results/data/cfd_faces.csv
 # caches (embeddings, detections)
 results/**/cache/
 # scratch

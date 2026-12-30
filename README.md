@@ -18,7 +18,7 @@ This project asks whether alignment, rather than accuracy, determines how _speci
 | **Q3**  | Are predictions more demographically uneven than people's ratings, and does this change with alignment?                                         | exploratory  |
 | **Q4**  | Does alignment matter differently for memorability than for social traits?                                                                      | exploratory  |
 
-The full rationale, design and decision rules are in the preregistration pages below. They are the same pages as the OSF wiki.
+The full rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are kept as registered, so the paths they mention are those at the tag `prereg-freeze`.
 
 ## Results
 
@@ -37,17 +37,17 @@ Figures and tables: notebook 04 (registered results) and `results/analysis/real/
 
 ## Preregistration pages
 
-0. [Home](notes/osf/00_home.md)
-1. [Background and rationale](notes/osf/01_background.md)
-2. [Research questions and hypotheses](notes/osf/02_questions_and_hypotheses.md)
-3. [Faces and human ratings](notes/osf/03_faces_and_ratings.md)
-4. [Models](notes/osf/04_models.md)
-5. [Analysis plan](notes/osf/05_analysis_plan.md)
-6. [Sensitivity and validation](notes/osf/06_sensitivity_and_validation.md)
-7. [Contingencies, existing data and deviations](notes/osf/07_contingencies_and_deviations.md)
-8. [Reproducibility](notes/osf/08_reproducibility.md)
-9. [Glossary](notes/osf/09_glossary.md)
-10. [Analyses added after registration](notes/osf/10_added_analyses.md)
+0. [Home](notes/study/00_home.md)
+1. [Background and rationale](notes/study/phase1/01_background.md)
+2. [Research questions and hypotheses](notes/study/phase1/02_questions_and_hypotheses.md)
+3. [Faces and human ratings](notes/study/phase1/03_faces_and_ratings.md)
+4. [Models](notes/study/phase1/04_models.md)
+5. [Analysis plan](notes/study/phase1/05_analysis_plan.md)
+6. [Sensitivity and validation](notes/study/phase1/06_sensitivity_and_validation.md)
+7. [Contingencies, existing data and deviations](notes/study/phase1/07_contingencies_and_deviations.md)
+8. [Reproducibility](notes/study/phase1/08_reproducibility.md)
+9. [Glossary](notes/study/phase1/09_glossary.md)
+10. [Analyses added after registration](notes/study/phase1/10_added_analyses.md)
 
 ## Data and models
 
@@ -76,7 +76,8 @@ No images, model weights or source data files are redistributed here. Per-face v
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
 | `results/followup/`                   | outputs of notebook 08                                                                                               |
-| `notes/osf/`                          | preregistration pages and their figures                                                                              |
+| `notes/study/`                        | study pages: `00_home.md` and `phase1/` (the registered pages and page 10)                                            |
+| `notes/osf/figures/`                  | figures of the registered pages, kept at the address those pages load them from                                      |
 | `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
 | `LICENSE`, `CITATION.cff`             | licence of the code, and how to cite the repository                                                                  |
 | `environment/`                        | exact package versions                                                                                               |

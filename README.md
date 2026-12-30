@@ -1,14 +1,16 @@
 # Human alignment of face recognition models in facial social impressions
 
-Master's thesis project. Code, derived data and preregistration materials.
+Master's thesis project: code, derived results and preregistration.
 
 **Preregistration:** OSF Registries, [osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)
 
-## The question
+## The study
 
-Social perception research often measures face impressions (trustworthiness, kindness, attractiveness, …) by mapping the embeddings of a face-recognition network onto human ratings. The network is usually chosen for its recognition accuracy. Hojjati et al. (2026) showed that recognition accuracy and agreement with human face perception (_alignment_) are distinct properties: beyond a certain level of performance, they trade off.
+Face-recognition networks are often used to measure social impressions, by mapping their embeddings onto human ratings of trustworthiness, kindness or attractiveness. The network is usually chosen for its recognition accuracy. Hojjati et al. (2026) showed that accuracy and agreement with human face perception (_alignment_) are distinct properties and that, beyond a certain level of performance, they trade off.
 
-This project asks whether alignment, rather than accuracy, determines how _specific_ such trait measures are. The outcome is **excess leakage**: how much a model's prediction of one trait also tracks other traits, beyond the entanglement already present in people's own ratings.
+This study tests whether alignment determines how _specific_ such trait measures are. The outcome is **excess leakage**: how much a network's prediction of one trait also tracks other traits, beyond the entanglement present in people's own ratings. Across 16 networks, higher alignment goes with lower excess leakage at equal recognition accuracy (H1). A linear transformation that raises alignment leaves excess leakage unchanged (H1b).
+
+![From a face photograph to predicted trait scores](notes/osf/figures/01_lens_pipeline.png)
 
 |         | Question                                                                                                                                        | Status       |
 | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
@@ -18,22 +20,27 @@ This project asks whether alignment, rather than accuracy, determines how _speci
 | **Q3**  | Are predictions more demographically uneven than people's ratings, and does this change with alignment?                                         | exploratory  |
 | **Q4**  | Does alignment matter differently for memorability than for social traits?                                                                      | exploratory  |
 
-The full rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are kept as registered, so the paths they mention are those at the tag `prereg-freeze`.
+The rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are the registered text, and the paths in them refer to the tag `prereg-freeze`.
 
 ## Results
 
-The confirmatory analysis was run once, on 27 November 2026, the day after registration (tag `real-run`). The analyses added afterwards are described on page 10 and are reported separately.
+The registered analysis was run once, on 27 November 2026, the day after registration (tag `real-run`).
 
-|                    | Result |
-| ------------------ | ------ |
-| **H1**             | Supported. Across the 16 models, one standard deviation of alignment corresponds to lower excess leakage, b = −0.0104 (wild cluster bootstrap-t, p = 0.003); every leave-one-family-out slope and the hold-out slope are negative. Excess leakage is below zero in all 16 models (−0.073 to −0.013), so a lower value lies further below the level that human ratings imply. Only differences between models are interpreted. |
-| **H1b**            | Not supported. Hojjati et al.'s transformation raises alignment on unseen trials in all 16 models (0.190 → 0.293) but does not lower excess leakage on the hold-out faces (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
-| **Q2**             | The richness of the predicted structure beyond noise is associated with alignment by ρ = +0.52, 95% CI [−0.08, 0.96]. |
-| **Q3**             | Excess demographic disparity rises with alignment, ρ = +0.72, 95% CI [0.12, 0.99], opposite to the expected direction. |
-| **Q4**             | Memorability is not distinct: its association with alignment (ρ = +0.82) lies above the 25th percentile of the 14 traits (0.53). The classification depends on the target: with the false-alarm rate, a registered sensitivity target, the association is +0.44 and memorability is distinct. |
-| **Methods checks** | Unregistered. The three conditions of H1 are also met with a wider penalty grid (b = −0.0067, p = 0.0246), although the slope is close to zero without the Dlib family (−0.0010); with log(embedding size) as a covariate (b = −0.0096, p = 0.002) and with every embedding reduced to 128 dimensions (b = −0.0104, p = 0.003). The transformation trained without PCA raises alignment (0.190 → 0.314) and leaves excess leakage unchanged (ΔL = −0.0006, p = 0.84). |
+| Question | Result |
+| -------- | ------ |
+| **H1**   | **Supported.** One standard deviation of alignment corresponds to a change in excess leakage of b = −0.0104 (wild cluster bootstrap-t, p = 0.003). All 12 leave-one-family-out slopes and the slope on the hold-out faces are negative. |
+| **H1b**  | **Not supported.** Hojjati et al.'s transformation raises alignment on unseen trials in all 16 networks (0.190 → 0.293), and excess leakage on the hold-out faces does not change (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
+| **Q2**   | The richness of the predicted structure beyond noise correlates with alignment at ρ = +0.52; the 95% interval includes zero [−0.08, 0.96]. |
+| **Q3**   | Excess demographic disparity rises with alignment, ρ = +0.72, 95% CI [0.12, 0.99], opposite to the expected direction. |
+| **Q4**   | Memorability is not distinct from the social traits: its association with alignment is ρ = +0.82, above the 25th percentile of the 14 traits (0.53). With the false-alarm rate, a registered sensitivity target, the association is +0.44 and memorability is distinct. |
 
-Figures and tables: notebook 04 (registered results) and `results/analysis/real/`.
+![Excess leakage against alignment, before and after adjustment for accuracy](results/analysis/real/figures_04/F2_h1_unadjusted_and_partial.png)
+
+**Methods checks (unregistered).** H1 meets its three conditions with a wider penalty grid (b = −0.0067, p = 0.0246), with log(embedding size) as a covariate (b = −0.0096, p = 0.002) and with every embedding reduced to 128 dimensions (b = −0.0104, p = 0.003). The transformation trained without PCA raises alignment (0.190 → 0.314) and leaves excess leakage unchanged (ΔL = −0.0006, p = 0.84).
+
+**Scope.** H1 is an association across 16 networks in 12 families. It depends partly on the Dlib family: with the wider penalty grid, the slope without it is −0.0010. Excess leakage is below zero in all 16 networks (−0.073 to −0.013), so a lower value lies further below the level that human ratings imply, and the study interprets differences between networks. The faces are mostly White US adults rated by US raters.
+
+Figures and tables are in notebook 04 and in `results/analysis/real/`. The analyses added after the registered run are described on page 10.
 
 ## Preregistration pages
 
@@ -56,7 +63,7 @@ Figures and tables: notebook 04 (registered results) and `results/analysis/real/
 - **External check and recognition test:** Chicago Face Database 3.0.1 (Ma, Correll & Wittenbrink, 2015).
 - **Models:** 16 face-recognition models in 12 families. Fourteen come from the Hojjati et al. release; two (ResNet-50 WebFace600K, Inception-ResNet-v1 CASIA-WebFace) were extracted for this project.
 
-No images, model weights or source data files are redistributed here. Per-face values derived from the rating data (`results/data/trait_scores_20.csv`, `results/data/cfd_faces.csv`) are written by notebook 01 and are not tracked. The repository contains checksum lists ([`datasets/MANIFEST.sha256`](datasets/MANIFEST.sha256), [`models/MANIFEST.sha256`](models/MANIFEST.sha256)) so that anyone who obtains the files from their owners can verify they are identical.
+Images, model weights and source data files are not redistributed. Per-face values derived from the rating data (`results/data/trait_scores_20.csv`, `results/data/cfd_faces.csv`) are written by notebook 01 and are not tracked. The repository contains checksum lists ([`datasets/MANIFEST.sha256`](datasets/MANIFEST.sha256), [`models/MANIFEST.sha256`](models/MANIFEST.sha256)) for verifying files obtained from their owners.
 
 ## Repository layout
 
@@ -66,18 +73,18 @@ No images, model weights or source data files are redistributed here. Per-face v
 | `notebooks/02_extension_models.ipynb` | extraction of the two extension models, pipeline check, copy check                                                   |
 | `notebooks/02b_h1_power.ipynb`        | power of the H1 test with the real model-level predictors                                                            |
 | `notebooks/03_analysis.ipynb`         | the full analysis; synthetic mode before registration, real mode after                                               |
-| `notebooks/04_results.ipynb`          | figures and tables of the registered results (no new tests)                                                          |
+| `notebooks/04_results.ipynb`          | figures and tables of the registered results                                                                         |
 | `notebooks/05_prediction_accuracy.ipynb` | prediction accuracy of the trait read-outs (unregistered, descriptive)                                               |
 | `notebooks/06_keles_and_checks.ipynb` | Keles et al.'s cross-prediction and checks B1–B4 (unregistered, exploratory)                                         |
 | `notebooks/07_methods_checks.ipynb`   | methods checks: penalty grid, effective degrees of freedom, equal dimensions, per-trait accuracy and leakage, transformation without PCA (unregistered) |
-| `notebooks/08_alignment_changes.ipynb` | follow-up study, preparation: a low-rank projection and a non-linear adapter that raise alignment, tested on similarity and recognition data only; no outcomes (unregistered) |
+| `notebooks/08_alignment_changes.ipynb` | preparation of the follow-up study: a low-rank projection and a non-linear adapter that raise alignment, tested on similarity and recognition data (unregistered) |
 | `results/data/`                       | outputs of notebook 01                                                                                               |
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
 | `results/followup/`                   | outputs of notebook 08                                                                                               |
 | `notes/study/`                        | study pages: `00_home.md` and `phase1/` (the registered pages and page 10)                                            |
-| `notes/osf/figures/`                  | figures of the registered pages, kept at the address those pages load them from                                      |
+| `notes/osf/figures/`                  | figures of the registered pages                                                                                      |
 | `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
 | `LICENSE`, `CITATION.cff`             | licence of the code, and how to cite the repository                                                                  |
 | `environment/`                        | exact package versions                                                                                               |

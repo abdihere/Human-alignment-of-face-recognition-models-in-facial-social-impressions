@@ -1,19 +1,19 @@
 # Analyses added after registration
 
-The confirmatory analysis described on *Analysis plan* was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Four notebooks were added afterwards. They read or extend the registered results but do not change the registered tests (H1, confirmatory; H1b, secondary), their decision rules or their results. Following the reporting rule on *Contingencies, existing data and deviations*, they are labelled *unregistered*, and they are listed in an update to the registration. This page states what each notebook adds, why it was added, and which faces and trials each step uses.
+The confirmatory analysis described on *Analysis plan* was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Notebooks 04 to 07 were added afterwards and are labelled *unregistered*, following the reporting rule on *Contingencies, existing data and deviations*. The registered tests (H1, confirmatory; H1b, secondary), their decision rules and their results are those of the registered run. This page describes the content and purpose of each added notebook and the faces and trials used at each step.
 
 | Notebook | Content | Status |
 | --- | --- | --- |
-| 04 | Figures and tables of the registered results | no new tests |
+| 04 | Figures and tables of the registered results | registered results |
 | 05 | Prediction accuracy of the trait read-outs | unregistered, descriptive |
 | 06 | Keles et al.'s (2021) cross-prediction and four checks (B1–B4) | unregistered, exploratory |
 | 07 | Methods checks of the read-out and the transformation | unregistered, sensitivity |
 
-*Background and rationale* calls H1b a second confirmatory test. *Research questions and hypotheses* defines it as a preregistered secondary hypothesis and H1 as the only confirmatory one; all results are reported under that definition.
+H1 is the only confirmatory hypothesis and H1b a preregistered secondary one, as defined on *Research questions and hypotheses*. *Background and rationale* refers to H1b as a second confirmatory test.
 
 ## Face sets
 
-The sets are those defined on *Faces and human ratings*. They are repeated here so that each step below can be read on its own.
+The sets are defined on *Faces and human ratings*.
 
 | Set | Size | Content |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ The sets are those defined on *Faces and human ratings*. They are repeated here 
 
 ## Data used in the registered analysis
 
-For reference, the faces and trials used at each step of the registered analysis (*Analysis plan*):
+Faces and trials at each step of the registered analysis (*Analysis plan*):
 
 | Step | Data |
 | --- | --- |
@@ -44,11 +44,11 @@ For reference, the faces and trials used at each step of the registered analysis
 
 ## 1. Registered results in figures (notebook 04)
 
-Notebook 04 reads the outputs of the registered run and draws the figures and tables that report H1, H1b, Q2–Q4 and the CFD check. It fits nothing and adds no test.
+Notebook 04 draws the figures and tables that report H1, H1b, Q2–Q4 and the CFD check from the outputs of the registered run.
 
 ## 2. Prediction accuracy (notebook 05)
 
-Every leakage measure is computed from the trait predictions, so their accuracy is reported before leakage. Notebook 05 reads the predictions cached by the registered run; nothing is refitted.
+Every leakage measure is computed from the trait predictions, so their accuracy is reported first. Notebook 05 uses the predictions cached by the registered run.
 
 - **Main set.** Out-of-fold accuracy ρᵢ for every model and target, averaged over the five partitions, as defined on *Analysis plan*.
 - **Hold-out set.** Accuracy of the read-out fitted on all main faces.
@@ -66,7 +66,7 @@ Keles et al. (2021) measured cross-prediction as the Spearman correlation betwee
 
 ## 4. Methods checks (notebook 07)
 
-Notebook 07 tests whether properties of the read-out, rather than of the models, shape the results. All of its analyses are sensitivity analyses; the registered results remain the confirmatory ones.
+Notebook 07 measures how far the results depend on properties of the read-out. Its analyses are sensitivity analyses.
 
 - **Penalty grid.** In the registered run, the smallest penalty was chosen for every trait in IRV1-CASIA, FaceNet and FaceNet512. The registered rule keeps such fits. Notebook 07 refits every read-out with 49 values from 10⁻⁷ to 10⁵ times the number of training faces, on the registered folds, and repeats H1.
 - **Embedding size.** The embeddings have 128 to 4,096 dimensions, and a linear read-out has one weight per dimension. Notebook 07 reports each read-out's effective degrees of freedom (main set, penalty of the read-out fitted on all main faces), adds log(embedding size) as a covariate to H1, and repeats H1 with every embedding reduced to 128 dimensions by PCA fitted on the in-fold main faces of each fold.

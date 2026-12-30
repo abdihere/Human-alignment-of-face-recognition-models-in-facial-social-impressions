@@ -4,7 +4,7 @@
 
 ## The study
 
-Face-recognition models turn a face into a list of numbers. Some models judge face similarity more like people do than others; this is their _alignment_. This thesis asks whether more aligned models give more **specific** predictions of people's social impressions of faces (trustworthy, kind, attractive, …). The measure is **excess leakage**: how much a model's prediction of one trait tracks other traits beyond the entanglement already present in people's own ratings.
+Face-recognition models represent a face as a vector of numbers. Their _alignment_ is how closely their judgments of face similarity agree with those of people. This thesis tests whether more aligned models give more **specific** predictions of social impressions of faces (trustworthy, kind, attractive, …). The measure is **excess leakage**: how much a model's prediction of one trait tracks other traits, beyond the entanglement present in people's own ratings.
 
 ## Research questions
 
@@ -20,7 +20,7 @@ Face-recognition models turn a face into a list of numbers. Some models judge fa
 
 - **Data:** 2,222 rated faces from Bainbridge et al. (2013); similarity trials and model embeddings from Hojjati et al. (2026); the Chicago Face Database as an external check.
 - **Models:** 16 face-recognition models in 12 families: the 14 recognition models in the Hojjati et al. release and two openly available networks (w600k_r50, IRV1-casia).
-- **Sharing:** no images, raw ratings or CFD rows are shared here.
+- **Sharing:** images, raw ratings and CFD rows are available from their owners and are not redistributed.
 
 ## Pages
 

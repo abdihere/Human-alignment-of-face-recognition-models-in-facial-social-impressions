@@ -1,3 +1,3 @@
 # Figures of the registered pages
 
-The pages registered on OSF load these figures from this address, so the folder stays here. The pages themselves are in `notes/study/phase1/`.
+The registered pages load their figures from this folder. The pages are in `notes/study/phase1/`.

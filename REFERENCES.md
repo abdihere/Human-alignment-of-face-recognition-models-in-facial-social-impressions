@@ -1,6 +1,6 @@
 # References
 
-DOIs checked against Crossref, publisher pages or PubMed. The BibTeX version is `references.bib`.
+Works cited in the study pages and notebooks. BibTeX: `references.bib`.
 
 ## Core papers and data
 

@@ -1,0 +1,4 @@
+# Code layout: ruff format
+line-length = 100
+# Frozen at registration
+extend-exclude = ["notebooks/03_analysis.ipynb", "notes/osf/figures/make_figures.py"]

@@ -20,7 +20,7 @@ This study tests whether alignment determines how _specific_ such trait measures
 | **Q3**  | Are predictions more demographically uneven than people's ratings, and does this change with alignment?                                         | exploratory  |
 | **Q4**  | Does alignment matter differently for memorability than for social traits?                                                                      | exploratory  |
 
-The rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are the registered text, and the paths in them refer to the tag `prereg-freeze`.
+The rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are the registered text, and the paths in them refer to the tag `prereg-freeze`. The [record of the registered commit](notes/study/registration/README.md) links the commit cited on page 8 to that tag.
 
 ## Results
 
@@ -101,7 +101,7 @@ Images, model weights and source data files are not redistributed. Per-face valu
     ```
     git clone https://github.com/AliMoharramipour/Human-Face-Similarity-Judgment-Dataset datasets/external/face_similarity_judgments
     ```
-    `FREEZE.sha256` lists the files frozen for the registration; check it at the tag `prereg-freeze`.
+    `FREEZE.sha256` lists the files frozen for the registration; check it at the tag `prereg-freeze`, after notebook 01 has written `trait_scores_20.csv`.
 2. For notebook 02 only, download the model weights and verify them against `models/MANIFEST.sha256`.
 3. Create a Python 3.11 environment:
     ```

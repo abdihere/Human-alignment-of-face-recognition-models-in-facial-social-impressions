@@ -59,7 +59,8 @@ Figures and tables are in notebook 04 and in `results/analysis/real/`. The analy
 ## Data and models
 
 - **Faces and ratings:** the 2,222 rated faces of the 10k US Adult Faces Database (Bainbridge, Isola & Oliva, 2013).
-- **Similarity judgments and embeddings:** Hojjati et al. (2026), [Zenodo, version 2](https://doi.org/10.5281/zenodo.21867002).
+- **Similarity judgments:** 33,465 trials ranked by 445 participants (Hojjati et al., 2026), published with every participant's ranking as the [Human Face Similarity Judgment Dataset](https://github.com/AliMoharramipour/Human-Face-Similarity-Judgment-Dataset) (CC BY 4.0).
+- **Embeddings and alignment transformation:** the release of Hojjati et al. (2026), [Zenodo, version 2](https://doi.org/10.5281/zenodo.21867002) (CC BY 4.0).
 - **External check and recognition test:** Chicago Face Database 3.0.1 (Ma, Correll & Wittenbrink, 2015).
 - **Models:** 16 face-recognition models in 12 families. Fourteen come from the Hojjati et al. release; two (ResNet-50 WebFace600K, Inception-ResNet-v1 CASIA-WebFace) were extracted for this project.
 
@@ -95,6 +96,10 @@ Images, model weights and source data files are not redistributed. Per-face valu
 1. Obtain the three datasets from their owners and place them as listed in `datasets/MANIFEST.sha256`; verify with
     ```
     sha256sum -c datasets/MANIFEST.sha256
+    ```
+    Notebook 08 also reads the public similarity dataset (commit 63ece01):
+    ```
+    git clone https://github.com/AliMoharramipour/Human-Face-Similarity-Judgment-Dataset datasets/external/face_similarity_judgments
     ```
     `FREEZE.sha256` lists the files frozen for the registration; check it at the tag `prereg-freeze`.
 2. For notebook 02 only, download the model weights and verify them against `models/MANIFEST.sha256`.

@@ -10,6 +10,7 @@ Works cited in the study pages and notebooks. BibTeX: `references.bib`.
 | Keles (2021). A Cautionary Note on Predicting Social Judgments from Faces with Deep Neural Networks | [10.1007/s42761-021-00075-5](https://doi.org/10.1007/s42761-021-00075-5) |
 | Hojjati (2026). Trade-off between performance and human-like perception in face recognition models | [10.31234/osf.io/bz3f9_v4](https://doi.org/10.31234/osf.io/bz3f9_v4) |
 | Hojjati (2026). Trade-off between performance and human-like perception in face recognition models: data and code (version 2) | [10.5281/zenodo.21867002](https://doi.org/10.5281/zenodo.21867002) |
+| Moharramipour (2025). Human Face Similarity Judgment Dataset (GitHub, commit 63ece01) | [repository](https://github.com/AliMoharramipour/Human-Face-Similarity-Judgment-Dataset) |
 | Bainbridge (2013). The Intrinsic Memorability of Face Photographs | [10.1037/a0033872](https://doi.org/10.1037/a0033872) |
 | Ma (2015). The Chicago Face Database: A free stimulus set of faces and norming data | [10.3758/s13428-014-0532-5](https://doi.org/10.3758/s13428-014-0532-5) |
 | Hu (2025). Goals Bias Face Perception | [10.1037/xge0001717](https://doi.org/10.1037/xge0001717) |

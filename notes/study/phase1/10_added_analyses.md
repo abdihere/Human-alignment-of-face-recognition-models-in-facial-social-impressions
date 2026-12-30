@@ -1,6 +1,6 @@
 # Analyses added after registration
 
-The confirmatory analysis described on *Analysis plan* was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Four notebooks were added afterwards. They read or extend the registered results but do not change the confirmatory tests (H1, H1b), their decision rules or their results. Following the reporting rule on *Contingencies, existing data and deviations*, they are labelled *unregistered*, and they are listed in an update to the registration. This page states what each notebook adds, why it was added, and which faces and trials each step uses.
+The confirmatory analysis described on *Analysis plan* was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Four notebooks were added afterwards. They read or extend the registered results but do not change the registered tests (H1, confirmatory; H1b, secondary), their decision rules or their results. Following the reporting rule on *Contingencies, existing data and deviations*, they are labelled *unregistered*, and they are listed in an update to the registration. This page states what each notebook adds, why it was added, and which faces and trials each step uses.
 
 | Notebook | Content | Status |
 | --- | --- | --- |
@@ -8,6 +8,8 @@ The confirmatory analysis described on *Analysis plan* was run once on the real 
 | 05 | Prediction accuracy of the trait read-outs | unregistered, descriptive |
 | 06 | Keles et al.'s (2021) cross-prediction and four checks (B1–B4) | unregistered, exploratory |
 | 07 | Methods checks of the read-out and the transformation | unregistered, sensitivity |
+
+*Background and rationale* calls H1b a second confirmatory test. *Research questions and hypotheses* defines it as a preregistered secondary hypothesis and H1 as the only confirmatory one; all results are reported under that definition.
 
 ## Face sets
 

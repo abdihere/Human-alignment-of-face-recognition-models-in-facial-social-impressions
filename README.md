@@ -30,7 +30,7 @@ The confirmatory analysis was run once, on 27 November 2026, the day after regis
 | **H1b**            | Not supported. Hojjati et al.'s transformation raises alignment on unseen trials in all 16 models (0.190 → 0.293) but does not lower excess leakage on the hold-out faces (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
 | **Q2**             | The richness of the predicted structure beyond noise is associated with alignment by ρ = +0.52, 95% CI [−0.08, 0.96]. |
 | **Q3**             | Excess demographic disparity rises with alignment, ρ = +0.72, 95% CI [0.12, 0.99], opposite to the expected direction. |
-| **Q4**             | Memorability is not distinct: its association with alignment (ρ = +0.82) lies above the 25th percentile of the 14 traits (0.53). |
+| **Q4**             | Memorability is not distinct: its association with alignment (ρ = +0.82) lies above the 25th percentile of the 14 traits (0.53). The classification depends on the target: with the false-alarm rate, a registered sensitivity target, the association is +0.44 and memorability is distinct. |
 | **Methods checks** | Unregistered. The three conditions of H1 are also met with a wider penalty grid (b = −0.0067, p = 0.0246), although the slope is close to zero without the Dlib family (−0.0010); with log(embedding size) as a covariate (b = −0.0096, p = 0.002) and with every embedding reduced to 128 dimensions (b = −0.0104, p = 0.003). The transformation trained without PCA raises alignment (0.190 → 0.314) and leaves excess leakage unchanged (ΔL = −0.0006, p = 0.84). |
 
 Figures and tables: notebook 04 (registered results) and `results/analysis/real/`.

@@ -2,7 +2,7 @@
 
 Master's thesis project. Code, derived data and preregistration materials.
 
-**Preregistration:** [OSF project](https://osf.io/n5hdm)
+**Preregistration:** OSF Registries, [osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)
 
 ## The question
 

@@ -37,5 +37,5 @@ Face-recognition models turn a face into a list of numbers. Some models judge fa
 
 ## Links
 
-- [Open Science Framework](https://osf.io/n5hdm)
+- [Registration on OSF Registries](https://osf.io/evgjc)
 - [Code repository](https://github.com/abdihere/Human-alignment-of-face-recognition-models-in-facial-social-impressions)

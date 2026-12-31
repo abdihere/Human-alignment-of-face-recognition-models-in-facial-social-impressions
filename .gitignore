@@ -14,3 +14,5 @@ results/data/cfd_faces.csv
 # caches (embeddings, detections)
 results/**/cache/
 results/analysis/real/methods/cache/
+# slides and personal guides, kept outside the repository
+presentation/

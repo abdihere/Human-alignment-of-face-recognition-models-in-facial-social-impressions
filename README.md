@@ -1,6 +1,8 @@
 # Human alignment of face recognition models in facial social impressions
 
-[**Muhammad Abdi**](https://www.linkedin.com/in/abdihere/), **Sobhan Hojjati**, **Zahra Bahmani Dehkordi**
+[**Muhammad Abdi**](https://www.linkedin.com/in/abdihere/)<sup>1</sup>, **Sobhan Hojjati**<sup>2</sup>, **Zahra Bahmani Dehkordi**<sup>1</sup>
+
+<sup>1</sup>Tarbiat Modares University · <sup>2</sup>Allameh Tabataba'i University (Tehran, Iran)
 
 Master's thesis project: code, derived results and preregistration.
 

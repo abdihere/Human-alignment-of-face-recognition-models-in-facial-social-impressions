@@ -5,10 +5,13 @@ type: software
 authors:
   - family-names: Abdi
     given-names: Muhammad
+    affiliation: "Cognitive Science, Faculty of Humanities, Tarbiat Modares University, Tehran, Iran"
   - family-names: Hojjati
     given-names: Sobhan
+    affiliation: "Cognitive Science, Allameh Tabataba'i University, Tehran, Iran"
   - family-names: Bahmani Dehkordi
     given-names: Zahra
+    affiliation: "Department of Bioelectronics, Faculty of Electrical and Computer Engineering, Tarbiat Modares University, Tehran, Iran"
 version: added-analyses
 date-released: "2026-12-21"
 license: MIT

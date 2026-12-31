@@ -1,6 +1,6 @@
-# Human alignment of face-recognition models and facial social impressions
+# Human alignment of face recognition models in facial social impressions
 
-**Status:** Ongoing
+**Status (December 2026):** registered analysis complete; follow-up study in preparation.
 
 ## The study
 
@@ -24,16 +24,16 @@ Face-recognition models represent a face as a vector of numbers. Their _alignmen
 
 ## Pages
 
-1. Background and rationale
-2. Research questions and hypotheses
-3. Faces and human ratings
-4. Models
-5. Analysis plan
-6. Sensitivity and validation
-7. Contingencies, existing data and deviations
-8. Reproducibility
-9. Glossary
-10. Analyses added after registration
+1. [Background and rationale](phase1/01_background.md)
+2. [Research questions and hypotheses](phase1/02_questions_and_hypotheses.md)
+3. [Faces and human ratings](phase1/03_faces_and_ratings.md)
+4. [Models](phase1/04_models.md)
+5. [Analysis plan](phase1/05_analysis_plan.md)
+6. [Sensitivity and validation](phase1/06_sensitivity_and_validation.md)
+7. [Contingencies, existing data and deviations](phase1/07_contingencies_and_deviations.md)
+8. [Reproducibility](phase1/08_reproducibility.md)
+9. [Glossary](phase1/09_glossary.md)
+10. [Analyses added after registration](phase1/10_added_analyses.md)
 
 ## Links
 

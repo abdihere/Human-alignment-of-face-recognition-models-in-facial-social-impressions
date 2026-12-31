@@ -1,6 +1,6 @@
 # Analyses added after registration
 
-The confirmatory analysis described on *Analysis plan* was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Notebooks 04 to 07 were added afterwards and are labelled *unregistered*, following the reporting rule on *Contingencies, existing data and deviations*. The registered tests (H1, confirmatory; H1b, secondary), their decision rules and their results are those of the registered run. This page describes the content and purpose of each added notebook and the faces and trials used at each step.
+The confirmatory analysis described under [Analysis plan](05_analysis_plan.md) was run once on the real data on 27 November 2026, the day after registration ([osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)). Notebooks 04 to 07 were added afterwards and are labelled *unregistered*, following the reporting rule under [Contingencies, existing data and deviations](07_contingencies_and_deviations.md). The registered tests (H1, confirmatory; H1b, secondary), their decision rules and their results are those of the registered run. This page describes the content and purpose of each added notebook and the faces and trials used at each step.
 
 | Notebook | Content | Status |
 | --- | --- | --- |
@@ -9,11 +9,11 @@ The confirmatory analysis described on *Analysis plan* was run once on the real 
 | 06 | Keles et al.'s (2021) cross-prediction and four checks (B1–B4) | unregistered, exploratory |
 | 07 | Methods checks of the read-out and the transformation | unregistered, sensitivity |
 
-H1 is the only confirmatory hypothesis and H1b a preregistered secondary one, as defined on *Research questions and hypotheses*. *Background and rationale* refers to H1b as a second confirmatory test.
+H1 is the only confirmatory hypothesis and H1b a preregistered secondary one, as defined under [Research questions and hypotheses](02_questions_and_hypotheses.md). [Background and rationale](01_background.md) refers to H1b as a second confirmatory test.
 
 ## Face sets
 
-The sets are defined on *Faces and human ratings*.
+The sets are defined under [Faces and human ratings](03_faces_and_ratings.md).
 
 | Set | Size | Content |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ The sets are defined on *Faces and human ratings*.
 
 ## Data used in the registered analysis
 
-Faces and trials at each step of the registered analysis (*Analysis plan*):
+Faces and trials at each step of the registered analysis ([Analysis plan](05_analysis_plan.md)):
 
 | Step | Data |
 | --- | --- |
@@ -50,9 +50,9 @@ Notebook 04 draws the figures and tables that report H1, H1b, Q2–Q4 and the CF
 
 Every leakage measure is computed from the trait predictions, so their accuracy is reported first. Notebook 05 uses the predictions cached by the registered run.
 
-- **Main set.** Out-of-fold accuracy ρᵢ for every model and target, averaged over the five partitions, as defined on *Analysis plan*.
+- **Main set.** Out-of-fold accuracy ρᵢ for every model and target, averaged over the five partitions, as defined under [Analysis plan](05_analysis_plan.md).
 - **Hold-out set.** Accuracy of the read-out fitted on all main faces.
-- **Penalties.** The share of penalties chosen at the edge of the grid, which the registered rule on *Contingencies, existing data and deviations* requires to be reported.
+- **Penalties.** The share of penalties chosen at the edge of the grid, which the registered rule under [Contingencies, existing data and deviations](07_contingencies_and_deviations.md) requires to be reported.
 
 ## 3. Keles et al.'s cross-prediction and four checks (notebook 06)
 

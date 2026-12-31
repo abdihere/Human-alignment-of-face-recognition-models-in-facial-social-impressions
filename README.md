@@ -1,14 +1,16 @@
 # Human alignment of face recognition models in facial social impressions
 
+[**Muhammad Abdi**](https://www.linkedin.com/in/abdihere/), **Sobhan Hojjati**, **Zahra Bahmani Dehkordi**
+
 Master's thesis project: code, derived results and preregistration.
 
 **Preregistration:** OSF Registries, [osf.io/evgjc](https://osf.io/evgjc), DOI [10.17605/OSF.IO/EVGJC](https://doi.org/10.17605/OSF.IO/EVGJC)
 
 ## The study
 
-Face-recognition networks are often used to measure social impressions, by mapping their embeddings onto human ratings of trustworthiness, kindness or attractiveness. The network is usually chosen for its recognition accuracy. Hojjati et al. (2026) showed that accuracy and agreement with human face perception (_alignment_) are distinct properties and that, beyond a certain level of performance, they trade off.
+Face-recognition models are often used to measure social impressions, by mapping their embeddings onto human ratings of trustworthiness, kindness or attractiveness. The model is usually chosen for its recognition accuracy. Hojjati et al. (2026) showed that accuracy and agreement with human face perception (_alignment_) are distinct properties and that, beyond a certain level of performance, they trade off.
 
-This study tests whether alignment determines how _specific_ such trait measures are. The outcome is **excess leakage**: how much a network's prediction of one trait also tracks other traits, beyond the entanglement present in people's own ratings. Across 16 networks, higher alignment goes with lower excess leakage at equal recognition accuracy (H1). A linear transformation that raises alignment leaves excess leakage unchanged (H1b).
+This study tests whether more aligned models give more _specific_ trait measures. The outcome is **excess leakage**: how much a model's prediction of one trait also tracks other traits, beyond the entanglement present in people's own ratings. Across 16 models, higher alignment goes with lower excess leakage at equal recognition accuracy (H1). A linear transformation that raises alignment leaves excess leakage unchanged (H1b).
 
 ![From a face photograph to predicted trait scores](notes/osf/figures/01_lens_pipeline.png)
 
@@ -20,7 +22,7 @@ This study tests whether alignment determines how _specific_ such trait measures
 | **Q3**  | Are predictions more demographically uneven than people's ratings, and does this change with alignment?                                         | exploratory  |
 | **Q4**  | Does alignment matter differently for memorability than for social traits?                                                                      | exploratory  |
 
-The rationale, design and decision rules are in the preregistration pages below. Pages 1–9 are the registered text, and the paths in them refer to the tag `prereg-freeze`. The [record of the registered commit](notes/study/registration/README.md) links the commit cited on page 8 to that tag.
+The rationale, design and decision rules are in the study pages below. Pages 1–9 are the registered text, and the paths in them refer to the tag `prereg-freeze`. The [record of the registered commit](notes/study/registration/README.md) links the commit cited on page 8 to that tag.
 
 ## Results
 
@@ -29,7 +31,7 @@ The registered analysis was run once, on 27 November 2026, the day after registr
 | Question | Result |
 | -------- | ------ |
 | **H1**   | **Supported.** One standard deviation of alignment corresponds to a change in excess leakage of b = −0.0104 (wild cluster bootstrap-t, p = 0.003). All 12 leave-one-family-out slopes and the slope on the hold-out faces are negative. |
-| **H1b**  | **Not supported.** Hojjati et al.'s transformation raises alignment on unseen trials in all 16 networks (0.190 → 0.293), and excess leakage on the hold-out faces does not change (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
+| **H1b**  | **Not supported.** Hojjati et al.'s transformation raises alignment on unseen trials in all 16 models (0.190 → 0.293), and excess leakage on the hold-out faces does not change (mean ΔL = −0.0027, 95% CI [−0.0068, 0.0038], Wilcoxon p = 0.93). |
 | **Q2**   | The richness of the predicted structure beyond noise correlates with alignment at ρ = +0.52; the 95% interval includes zero [−0.08, 0.96]. |
 | **Q3**   | Excess demographic disparity rises with alignment, ρ = +0.72, 95% CI [0.12, 0.99], opposite to the expected direction. |
 | **Q4**   | Memorability is not distinct from the social traits: its association with alignment is ρ = +0.82, above the 25th percentile of the 14 traits (0.53). With the false-alarm rate, a registered sensitivity target, the association is +0.44 and memorability is distinct. |
@@ -38,11 +40,11 @@ The registered analysis was run once, on 27 November 2026, the day after registr
 
 **Methods checks (unregistered).** H1 meets its three conditions with a wider penalty grid (b = −0.0067, p = 0.0246), with log(embedding size) as a covariate (b = −0.0096, p = 0.002) and with every embedding reduced to 128 dimensions (b = −0.0104, p = 0.003). The transformation trained without PCA raises alignment (0.190 → 0.314) and leaves excess leakage unchanged (ΔL = −0.0006, p = 0.84).
 
-**Scope.** H1 is an association across 16 networks in 12 families. It depends partly on the Dlib family: with the wider penalty grid, the slope without it is −0.0010. Excess leakage is below zero in all 16 networks (−0.073 to −0.013), so a lower value lies further below the level that human ratings imply, and the study interprets differences between networks. The faces are mostly White US adults rated by US raters.
+**Scope.** H1 is an association across 16 models in 12 families. It depends partly on the Dlib family: with the wider penalty grid, the slope without it is −0.0010. Excess leakage is below zero in all 16 models (−0.073 to −0.013), so a lower value lies further below the level that human ratings imply, and the study interprets differences between models. The faces are mostly White US adults rated by US raters.
 
 Figures and tables are in notebook 04 and in `results/analysis/real/`. The analyses added after the registered run are described on page 10.
 
-## Preregistration pages
+## Study notes
 
 0. [Home](notes/study/00_home.md)
 1. [Background and rationale](notes/study/phase1/01_background.md)
@@ -83,7 +85,7 @@ Images, model weights and source data files are not redistributed. Per-face valu
 | `results/models/m2/`                  | outputs of notebooks 02 and 02b                                                                                      |
 | `results/analysis/synthetic/`         | synthetic run of notebook 03                                                                                         |
 | `results/analysis/real/`              | real run of notebook 03 (after registration)                                                                         |
-| `results/followup/`                   | outputs of notebook 08                                                                                               |
+| `results/followup/`                   | outputs of notebook 08, once it has been run on the full data                                                        |
 | `notes/study/`                        | study pages: `00_home.md` and `phase1/` (the registered pages and page 10)                                            |
 | `notes/osf/figures/`                  | figures of the registered pages                                                                                      |
 | `REFERENCES.md`, `references.bib`     | all cited methods, papers, models and datasets, with DOIs                                                            |
@@ -109,6 +111,10 @@ Images, model weights and source data files are not redistributed. Per-face valu
     ```
 4. Run the notebooks in order. Notebook 03 is set to the real mode of the registered run; its synthetic mode reruns the simulation made before registration.
 
+## Citation and licence
+
+See [`CITATION.cff`](CITATION.cff). The code (notebooks and scripts) is released under the MIT licence ([`LICENSE`](LICENSE)). Text, figures and result files (`notes/`, `results/`, `REFERENCES.md`) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the licence of the OSF registration. The datasets, the model weights and Hojjati et al.'s data and code release are not part of this repository and remain under their own terms; `datasets/MANIFEST.sha256` and `models/MANIFEST.sha256` identify the files used.
+
 ## References
 
 The full reference list for the methods, models and datasets, with DOIs, is in [`REFERENCES.md`](REFERENCES.md) (BibTeX: [`references.bib`](references.bib)). The data sources:
@@ -118,7 +124,3 @@ Bainbridge, W. A., Isola, P., & Oliva, A. (2013). The intrinsic memorability of 
 Hojjati, S., Keshvari Ghadikolai, D., Shakeripour, A., Bahmani, Z., Shibata, K., Lau, H., & Moharramipour, A. (2026). _Trade-off between performance and human-like perception in face recognition models_ [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/bz3f9_v4
 
 Ma, D. S., Correll, J., & Wittenbrink, B. (2015). The Chicago face database: A free stimulus set of faces and norming data. _Behavior Research Methods, 47_(4), 1122–1135. https://doi.org/10.3758/s13428-014-0532-5
-
-## License
-
-The code (notebooks and scripts) is released under the MIT License ([`LICENSE`](LICENSE)). Text, figures and result files (`notes/`, `results/`, `REFERENCES.md`) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the licence of the OSF registration. The datasets, the model weights and Hojjati et al.'s data and code release are not part of this repository and remain under their own terms; `datasets/MANIFEST.sha256` and `models/MANIFEST.sha256` identify the files used.

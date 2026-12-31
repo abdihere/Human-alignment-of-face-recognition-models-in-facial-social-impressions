@@ -13,6 +13,4 @@ results/data/trait_scores_20.csv
 results/data/cfd_faces.csv
 # caches (embeddings, detections)
 results/**/cache/
-# scratch
-a.txt
 results/analysis/real/methods/cache/
